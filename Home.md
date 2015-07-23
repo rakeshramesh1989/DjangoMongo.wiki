@@ -26,11 +26,11 @@ Django Mongodb engine was used in this project to Integrate MongoDB with Django
 
 
 7) Open Mongo terminal using the command mongo .Type the following command 
-          `**show dbs ** -   List the database 
-           **use quiz_project** - name of  the database used in our project .
-          **show collections**   - Lists the collections/models in our project 
-          **db.quiz_post.find()**  - Lists the data inside post model . 
-          example output - { "_id" : ObjectId("55b112cf4a838a219ec0ff1d"), "text" : "Just wanted to drop a note from >   Django. Cya!", "tags" : [ "mongodb", "django" ], "comments" : [ ], "title" : "Hello MongoDB!" } `
+          `show dbs -   List the database 
+use quiz_project - name of  the database used in our project .
+          show collections   - Lists the collections/models in our project 
+          **db.quiz_post.find()  - Lists the data inside post model . 
+          example output - { "_id" : ObjectId("55b112cf4a838a219ec0ff1d"), "text" : "Just wanted to drop a note from Django. Cya!", "tags" : [ "mongodb", "django" ], "comments" : [ ], "title" : "Hello MongoDB!" }'
 
 
 
